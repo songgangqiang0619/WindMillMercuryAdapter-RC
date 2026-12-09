@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "MercuryAdapter", targets: ["MercuryAdapterSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.1"),
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC-spm.git", exact: "5.12.2"),
         .package(url: "https://github.com/bayescom/iOS_BayesSDK.git", exact: "5.0.1")
     ],
     targets: [
