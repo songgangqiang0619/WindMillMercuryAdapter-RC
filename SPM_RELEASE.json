@@ -1,20 +1,20 @@
 {
   "package": {
     "arm64_simulator": true,
-    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/596ee04519c33e561fc7cb4fed47e32619ff5b2dbd5402ce6b7296bf1ccebb11/WindMillMercuryAdapter.xcframework.zip",
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/884bc70e4de5d6edea48d979000694bad21df984bc91f3e671d4f31a6e79bfd8/WindMillMercuryAdapter.xcframework.zip",
     "filename": "WindMillMercuryAdapter.xcframework.zip",
     "files": {
-      "Package.swift": "e1636b3a5fbe5af3c6c03131da19c0397006062b4754dafb83cfc256eaed3b2b",
+      "Package.swift": "fc983e76d101616f51c59fd00af85405d06446b7cd436562d44ab12d5fd5749f",
       "Sources/MercuryAdapterSupport/Support.swift": "0366a0dfefbe873b7103d029a070a99feb8ea254912044dfa138b4fe9742dbcd"
     },
     "product": "MercuryAdapter",
     "repo": "WindMillMercuryAdapter-RC-spm",
-    "sha256": "596ee04519c33e561fc7cb4fed47e32619ff5b2dbd5402ce6b7296bf1ccebb11",
-    "tag": "5.12.2",
+    "sha256": "884bc70e4de5d6edea48d979000694bad21df984bc91f3e671d4f31a6e79bfd8",
+    "tag": "5.12.3",
     "url": "https://github.com/songgangqiang0619/WindMillMercuryAdapter-RC-spm.git"
   },
-  "plan_sha256": "261563cd5b90a0fa47cf50e0d23bd35c0f9d1b2139656b467d2711e3530f35b3",
-  "sdk_version": "5.12.0",
-  "source_commit": "8e07d620bec9418ea837bc7082a3f15e014fb9f6",
+  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "sdk_version": "5.12.1",
+  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
   "status": "rc"
 }
