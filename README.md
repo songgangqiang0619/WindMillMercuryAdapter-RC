@@ -1,4 +1,4 @@
-# WindMillMercuryAdapter-RC-spm
+# WindMillMercuryAdapter-RC
 
 RC tag `5.12.3` · Product `MercuryAdapter`.
 
